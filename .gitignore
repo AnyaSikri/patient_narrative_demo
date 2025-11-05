@@ -1,0 +1,28 @@
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Generated output files
+Filled_Narrative_*.docx
+
+# Python cache
+.pytest_cache/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Potentially sensitive data files (uncomment if needed)
+# *.xlsx
+# *.docx
+
